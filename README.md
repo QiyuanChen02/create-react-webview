@@ -1,130 +1,67 @@
-# VSCode React Webview Template
+# create-react-webview
 
-A modern template for building Visual Studio Code extensions with React-powered webviews using Vite.
+Scaffold a VS Code extension with React webview.
 
-## Features
+## Usage
 
-- 🚀 **Fast Development** - Powered by Vite with Hot Module Replacement (HMR)
-- ⚛️ **React 18** - Build modern UIs with React
-- 🔄 **Dual Mode Support** - Seamless development and production builds
-- 🔒 **Secure CSP** - Content Security Policy configured for both dev and production
-- 📦 **TypeScript** - Full TypeScript support for type safety
-
-## What's Inside
-
-This template provides a complete setup for creating VS Code extensions with React webviews:
-
-- **Extension Host** ([src/extension.ts](src/extension.ts)) - The main extension entry point
-- **Webview Content Handler** ([src/getWebviewContent.ts](src/getWebviewContent.ts)) - Smart content delivery for dev/prod
-- **React Application** ([webview/src/](webview/src/)) - Your React webview UI
-- **Vite Configuration** ([webview/vite.config.ts](webview/vite.config.ts)) - Optimized build setup
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js (v18 or higher)
-- Visual Studio Code
-
-### Installation
-
-1. Clone this repository
-2. Install dependencies:
+Create a new project with npm:
 
 ```bash
-npm install
-cd webview
-npm install
-cd ..
+npm create react-webview my-extension
 ```
 
-### Development
+Or with npx:
 
-1. **Start the Vite dev server** (in one terminal):
-   ```bash
-   cd webview
-   npm run dev
-   ```
-
-2. **Launch the extension** (in VS Code):
-   - Press `F5` to open a new Extension Development Host window
-   - Run the command `Hello World` from the Command Palette (`Ctrl+Shift+P`)
-
-3. **See your changes live** - Edit files in `webview/src/` and see instant updates with HMR
-
-### Building for Production
-
-1. **Build the React app**:
-   ```bash
-   cd webview
-   npm run build
-   ```
-
-2. **Package the extension**:
-   ```bash
-   vsce package
-   ```
-
-## Project Structure
-
-```
-.
-├── src/
-│   ├── extension.ts           # Extension activation & commands
-│   └── getWebviewContent.ts   # Webview HTML generation
-├── webview/
-│   ├── src/
-│   │   ├── App.tsx           # Main React component
-│   │   └── main.tsx          # React entry point
-│   ├── vite.config.ts        # Vite configuration
-│   └── package.json          # Webview dependencies
-└── package.json              # Extension manifest
+```bash
+npx create-react-webview my-extension
 ```
 
-## How It Works
+Or with pnpm:
 
-### Development Mode
+```bash
+pnpm create react-webview my-extension
+```
 
-- Runs a Vite dev server on port 5174
-- Webview loads React app from `http://localhost:5174`
-- Enables HMR for instant feedback
-- CSP configured to allow dev server connections
+Or with yarn:
 
-### Production Mode
+```bash
+yarn create react-webview my-extension
+```
 
-- Webview serves static files from `webview/dist/`
-- All assets are properly resolved using VS Code's webview URI scheme
-- Strict CSP for security
-- Optimized and bundled code
+## What's Included
 
-## Customization
+This template provides:
 
-### Modify the React App
+- VS Code extension setup with TypeScript
+- React webview with Vite for fast development
+- Pre-configured build and development scripts
+- Example code to get you started
 
-Edit files in `webview/src/`:
-- [`App.tsx`](webview/src/App.tsx) - Main React component
-- [`App.css`](webview/src/App.css) - Styling
+## Next Steps
 
-### Add Extension Commands
+After creating your project:
 
-Modify [`src/extension.ts`](src/extension.ts) to add new commands or functionality.
+1. Navigate to your project directory:
+   ```bash
+   cd my-extension
+   ```
 
-### Configure Vite
+2. Open in VS Code:
+   ```bash
+   code .
+   ```
 
-Adjust build settings in [`webview/vite.config.ts`](webview/vite.config.ts).
+3. Press `F5` to open a new VS Code window with your extension loaded
 
-## Security
+4. Test your extension and start building!
 
-This template implements Content Security Policy (CSP) for both development and production:
+## Development
 
-- Restricts script sources to approved origins
-- Prevents inline scripts (except with nonce)
-- Limits resource loading to trusted sources
+- Main extension code is in the `src/` directory
+- React webview code is in the `webview/` directory
+- Use `npm run compile` to build the extension
+- Use `npm run watch` for development with auto-recompile
 
 ## License
 
-[MIT](LICENSE)
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
+MIT

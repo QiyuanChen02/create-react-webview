@@ -1,45 +1,34 @@
 {
   "name": "create-react-webview",
-  "displayName": "create-react-webview",
-  "description": "",
-  "version": "0.0.1",
-  "engines": {
-    "vscode": "^1.105.0"
+  "version": "1.0.0",
+  "description": "Scaffold a VS Code extension with React webview",
+  "type": "module",
+  "bin": {
+    "create-react-webview": "./index.js"
   },
-  "categories": [
-    "Other"
+  "files": [
+    "index.js",
+    "react-webview-template"
   ],
-  "activationEvents": [],
-  "main": "./out/extension.js",
-  "contributes": {
-    "commands": [
-      {
-        "command": "create-react-webview.helloWorld",
-        "title": "Hello World"
-      }
-    ]
-  },
-  "scripts": {
-    "vscode:prepublish": "npm run compile",
-    "compile": "tsc -p ./",
-    "watch": "tsc -watch -p ./",
-    "pretest": "npm run compile && npm run lint",
-    "lint": "eslint src",
-    "test": "vscode-test"
-  },
+  "keywords": [
+    "vscode",
+    "extension",
+    "react",
+    "webview",
+    "template",
+    "scaffold"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/QiyuanChen02/react-webview.git"
+    "url": "https://github.com/QiyuanChen02/create-react-webview.git"
   },
-  "devDependencies": {
-    "@types/vscode": "^1.105.0",
-    "@types/mocha": "^10.0.10",
-    "@types/node": "22.x",
-    "@typescript-eslint/eslint-plugin": "^8.42.0",
-    "@typescript-eslint/parser": "^8.42.0",
-    "eslint": "^9.34.0",
-    "typescript": "^5.9.2",
-    "@vscode/test-cli": "^0.0.11",
-    "@vscode/test-electron": "^2.5.2"
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "fs-extra": "^11.2.0",
+    "globby": "^16.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
