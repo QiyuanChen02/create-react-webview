@@ -1,6 +1,6 @@
 {
   "name": "create-react-webview",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "description": "Scaffold a VS Code extension with React webview",
   "type": "module",
   "bin": {
@@ -25,8 +25,11 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
+    "chalk": "^5.6.2",
     "fs-extra": "^11.2.0",
-    "globby": "^16.0.0"
+    "globby": "^16.0.0",
+    "ora": "^9.0.0",
+    "prompts": "^2.4.2"
   },
   "engines": {
     "node": ">=18.0.0"

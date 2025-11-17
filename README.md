@@ -1,66 +1,114 @@
 # create-react-webview
 
-Scaffold a VS Code extension with React webview.
+**TL;DR:** An interactive CLI to scaffold VS Code extensions with React webviews. Get hot reload in development and a secure production build instantly.
 
-## Usage
+![Hot Reload Showcase](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/d4t5zm13g1n45uzq1cq3.gif)
 
-Create a new project with npm:
+## Features
+
+✨ **Interactive CLI** - Colorful prompts guide you through setup  
+🚀 **Modern Stack** - TypeScript, React 18+, and Vite out of the box  
+🔥 **Hot Reload** - HMR with React Fast Refresh in development  
+🔒 **Production Ready** - Secure CSP-compliant bundle  
+📦 **Pre-configured** - ESLint, TypeScript, and best practices included
+
+## Quick Start
+
+### Using npm (recommended)
+
+```bash
+npm create react-webview
+```
+
+### With a project name
 
 ```bash
 npm create react-webview my-extension
 ```
 
-Or with npx:
+### Alternative package managers
 
 ```bash
-npx create-react-webview my-extension
-```
+# pnpm
+pnpm create react-webview
 
-Or with pnpm:
+# yarn
+yarn create react-webview
+
+# npx
+npx create-react-webview
+```
+### Ready for Development
+
+- **Extension code** in TypeScript ready to customize
+- **React webview** with Vite configured for hot reload
+- **Pre-built scripts** for dev, build, and test
+- **Content Security Policy (CSP)** safe in production
+
+## How It Works
+
+### Development Mode
+- **Hot Module Replacement (HMR)** via Vite for instant feedback
+- Vite dev server runs on `localhost:5174`
+- React Fast Refresh enabled for seamless updates
+- Wide-open CORS for local development
+
+### Production Mode
+- **Secure bundle** with strict Content Security Policy
+- No `unsafe-eval` - production-ready security
+- Asset URLs rewritten with `webview.asWebviewUri()`
+- Minified and optimized build
+
+## Start Developing
+
+After scaffolding:
 
 ```bash
-pnpm create react-webview my-extension
+cd my-extension
+code .
 ```
 
-Or with yarn:
+### In one terminal - Start the dev server
 
 ```bash
-yarn create react-webview my-extension
+cd webview
+npm run dev
 ```
 
-## What's Included
+### In VS Code - Press F5
 
-This template provides:
+This launches the Extension Development Host. Run the `Hello World` command from the Command Palette to see your React app in the Webview with Hot Reload enabled!
 
-- VS Code extension setup with TypeScript
-- React webview with Vite for fast development
-- Pre-configured build and development scripts
-- Example code to get you started
+## Understanding the Template
+
+For a detailed deep-dive into how this template works, including architecture, security considerations, and implementation details, read:
+
+📖 **[How to use React with a VSCode Webview](https://dev.to/failtowinpro/how-to-use-react-with-a-vscode-webview-4o58)**
+
+## Build for Production
+
+```bash
+cd webview
+npm run build
+```
+
+Then publish to the VS Code Marketplace following the [official guide](https://code.visualstudio.com/api/working-with-extensions/publishing-extension).
 
 ## Next Steps
 
-After creating your project:
+1. ✏️ Customize the UI in `webview/src/App.tsx`
+2. 🔧 Add extension logic in `src/extension.ts`
+3. 💬 Implement webview/extension communication
+4. 🚀 Publish to the VS Code Marketplace
 
-1. Navigate to your project directory:
-   ```bash
-   cd my-extension
-   ```
+## Learn More
 
-2. Open in VS Code:
-   ```bash
-   code .
-   ```
+- [VS Code Extension API](https://code.visualstudio.com/api)
+- [Webview API](https://code.visualstudio.com/api/extension-guides/webview)
+- [React Documentation](https://react.dev)
+- [Vite Documentation](https://vitejs.dev)
 
-3. Press `F5` to open a new VS Code window with your extension loaded
-
-4. Test your extension and start building!
-
-## Development
-
-- Main extension code is in the `src/` directory
-- React webview code is in the `webview/` directory
-- Use `npm run compile` to build the extension
-- Use `npm run watch` for development with auto-recompile
+⭐️ If you found this helpful, consider starring the repo!
 
 ## License
 
